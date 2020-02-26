@@ -35,13 +35,13 @@
     tags: {
       1: {
         id: 1,
-        name: "buildings",
+        name: "buildings"
       }
     },
     taggedPhotos: {
       1: {
-        tagId: 1
-        photoId: 1,
+        tagId: 1,
+        photoId: 1
       }
     },
     taggedAlbums: {
