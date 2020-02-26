@@ -49,7 +49,8 @@
         tagId: 1
         albumId: 1,
       }
-    },
+    }
+  },
   ui: {
     loading: true/false
   },
