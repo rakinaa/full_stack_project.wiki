@@ -6,7 +6,7 @@
         id: 1,
         username: "joe",
         uploadedPhotoIds: [2, 6],
-        ownedAlbumIds: [1,3]
+        ownedAlbumIds: [1, 3]
       }
     },
     photos: {
