@@ -40,12 +40,14 @@
     },
     taggedPhotos: {
       1: {
+        id: 1,
         tagId: 1,
         photoId: 1
       }
     },
     taggedAlbums: {
       1: {
+        id: 1,
         tagId: 1,
         albumId: 1
       }
