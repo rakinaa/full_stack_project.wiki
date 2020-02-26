@@ -9,6 +9,14 @@
         ownedAlbumIds: [1, 3]
       }
     },
+    comments: {
+      1: {
+        id: 1,
+        userId: 1,
+        photoId: 1,
+        body: "first"
+      }
+    },
     photos: {
       1: {
         id: 1,
