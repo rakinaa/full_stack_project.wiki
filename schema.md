@@ -69,7 +69,7 @@
 | `name`               | string    | not null, indexed              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-+ index on `:name, unique: true`
++ index on `name, unique: true`
 
 ## `tagged_items`
 | column name          | data type | details                        |
