@@ -46,8 +46,8 @@
     },
     taggedAlbums: {
       1: {
-        tagId: 1
-        albumId: 1,
+        tagId: 1,
+        albumId: 1
       }
     }
   },
