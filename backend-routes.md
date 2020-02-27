@@ -29,5 +29,5 @@
 + `DELETE /api/albums/:id` - remove a album
 
 ### `tags`
-+ `POST /api/chirps/:chirp_id/tags` - add a tag to database
-+ `DELETE /api/chirps/:chirp_id/tags` - remove a tag from database
++ `POST /api/tags` - add a tag to database
++ `DELETE /api/tags` - remove a tag from database
