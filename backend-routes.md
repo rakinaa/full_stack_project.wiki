@@ -30,4 +30,4 @@
 
 ### `tags`
 + `POST /api/tags` - add a tag to database
-+ `DELETE /api/tags` - remove a tag from database
++ `DELETE /api/tags/:id` - remove a tag from database
