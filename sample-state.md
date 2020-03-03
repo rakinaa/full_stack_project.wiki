@@ -20,17 +20,13 @@
     photos: {
       1: {
         id: 1,
-        userId: 1,
-        imageUrl: "url.com/image.jpg",
-        tagIds: [1, 3]
+        userId: 1
       }
     },
     photoAlbums: {
       1: {
         id: 1,
-        userId: 1,
-        includedPhotoIds: [1, 4, 8],
-        tagIds: [1, 4]
+        userId: 1
       }
     },
     albumInclusions: {
@@ -62,7 +58,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal: "login"
   },
   errors: {
     login: ["Incorrect username/password combination"]
