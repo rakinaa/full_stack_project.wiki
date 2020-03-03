@@ -26,15 +26,7 @@ Our components are organized as follows:
     + `PhotoIndexItem`
   + `AlbumIndex`
     + `AlbumIndexItem`
-+ `/photo/new`
-  + `PhotoForm`
 + `/photos/:photoId`
   + `PhotoShow`
-+ `/photos/:photoId/edit`
-  + `PhotoForm`
-+ `/album/new`
-  + `AlbumForm`
 + `/albums/:albumId`
   + `AlbumShow`
-+ `/albums/:albumId/edit`
-  + `AlbumForm`
