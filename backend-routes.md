@@ -15,14 +15,14 @@
 + `DELETE /api/session` - log out
 
 ### `photos`
-+ `GET /api/photos` - returns relevant photos (filtered by `data`/`params`)
++ `GET /api/photos` - returns index of photos
 + `GET /api/photos/:id` - returns photo
 + `POST /api/photos` - creates a photo
 + `PATCH /api/photos/:id` - edit a photo
 + `DELETE /api/photos/:id` - remove a photo
 
 ### `albums`
-+ `GET /api/albums` - returns relevant albums (filtered by `data`/`params`)
++ `GET /api/albums` - returns index of albums
 + `GET /api/albums/:id` - returns album
 + `POST /api/albums` - creates a album
 + `PATCH /api/albums/:id` - edit a album
