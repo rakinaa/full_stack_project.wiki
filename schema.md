@@ -20,7 +20,6 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed              |
 | `caption`            | string    | not null                       |
-| `id`                 | integer   | not null, primary key          |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
