@@ -18,8 +18,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null, indexed              |
-| `caption`            | string    | not null                       |
+| `title`              | string    | indexed                        |
+| `description`        | string    |                                |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
