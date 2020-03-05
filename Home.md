@@ -2,7 +2,7 @@ Welcome to the Pictr wiki!
 
 # Pictr Design Documents
 
-[Pictr Live]()
+[Pictr Live](https://pictrapp.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
